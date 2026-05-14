@@ -1,0 +1,16 @@
+{
+    "temas": [
+        {
+            "titulo": "Precio Curso Python",
+            "contenido": "El curso de Python tiene un costo de 200 USD y puede abonarse en 2 cuotas."
+        },
+        {
+            "titulo": "Horarios",
+            "contenido": "Las clases se dictan lunes y miércoles de 18 a 20 horas."
+        },
+        {
+            "titulo": "Fechas de Examen",
+            "contenido": "El examen final se realiza el 15 de diciembre."
+        }
+    ]
+}
